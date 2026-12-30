@@ -1,5 +1,7 @@
 # Compose SDK Monorepo
 
+[Repository overview](docs/repository-card.svg) · [Code report card](docs/report-cards/overview.svg) · [Review notes](docs/report-cards/README.md)
+
 Sisense Compose SDK lets you build queries, charts and filters in application code. You can define a chart from scratch, display an existing dashboard widget by ID or pass query results to your own visualization.
 
 This repository contains 12 SDK packages for JavaScript and TypeScript. Start with the [local Hello World](./docs/hello-world.md) to run SDK code without a Sisense account or a dependency install. The [architecture guide](./docs/architecture.md) traces a query from the UI to the server and maps each package to its source.
