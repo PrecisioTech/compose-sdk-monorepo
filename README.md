@@ -1,60 +1,52 @@
 # Compose SDK Monorepo
 
-Compose SDK is a Software Development Kit that enables a composable, code-driven way to use Sisense platform capabilities. Build analytics and data-driven experiences into your product with code using Compose SDK, a set of client-side libraries and components for query composition, data visualization, and more.
+[Repository overview](docs/repository-card.svg) · [Code report card](docs/report-cards/overview.svg) · [Review notes](docs/report-cards/README.md)
 
-- **Create Sisense queries, charts, and filters directly from your application code**
-  No predefined dashboards or widgets required - or render existing widgets by ID. Mix and match approaches to fit your needs.
-- **Composable, modular and extensible**
-  Use our components, customize them, or bring your own. Compose SDK works equally well for building new applications or upgrading existing ones to use Sisense’s powerful analytics platform.
-- **Built with developer experience in mind**
-  The SDK is available via GitHub and NPM, supports Typescript and React, and includes documentation, code samples and CLI tools that help you get things done with ease.
+Sisense Compose SDK lets you build queries, charts and filters in application code. You can define a chart from scratch, display an existing dashboard widget by ID or pass query results to your own visualization.
 
-## What you need to know
+This repository contains 12 SDK packages for JavaScript and TypeScript. Start with the [local Hello World](./docs/hello-world.md) to run SDK code without a Sisense account or a dependency install. The [architecture guide](./docs/architecture.md) traces a query from the UI to the server and maps each package to its source.
 
-- Compose SDK requires a Sisense license & access to a Sisense instance
-- Compose SDK supports Sisense version L2022.11 or newer
-- Compose SDK currently supports development using JavaScript/Typescript and React
-- This repository is a monorepo containing all SDK packages. You can find the individual packages [here](https://www.npmjs.com/search?q=%40sisense%2Fsdk)
+## Choose a starting point
 
-## Documentation
+| Goal | Where to start |
+| --- | --- |
+| Build an app | [React](./docs-md/sdk/quickstart.md), [Angular](./docs-md/sdk/quickstart-angular.md) or [Vue](./docs-md/sdk/quickstart-vue.md) quickstart |
+| Describe dimensions, measures and filters | [Data model guide](./docs-md/sdk/guides/data-model.md) |
+| Generate a model from a Sisense data source | [CLI usage](./packages/sdk-cli/README.md) |
+| Render a query result with another chart library | [External charts guide](./docs-md/sdk/guides/charts/guide-external-charts.md) |
+| Find a published package | [Compose SDK packages on npm](https://www.npmjs.com/search?q=%40sisense%2Fsdk) |
 
-You can find documentation for Compose SDK on the [Sisense Developer Portal](https://sisense.dev).
+To query a live server, you need a Sisense license and access to a Sisense instance running L2022.11 or newer. See [authentication and security](./docs-md/sdk/authentication-security.md) before connecting an app.
 
-A demo application for Compose SDK + Typescript + React is available at https://csdk-react.sisense.com/. The source code repo is at [compose-sdk-react-demo](https://github.com/sisense/compose-sdk-react-demo).
+The [Sisense Developer Portal](https://sisense.dev) hosts the SDK documentation. You can also explore the [React and TypeScript demo](https://csdk-react.sisense.com/) and its [source code](https://github.com/sisense/compose-sdk-react-demo).
 
-## Overview of Development Tools
+## Develop the SDK
 
-This project uses [Yarn 3](https://github.com/yarnpkg/berry) for package management,
-[Yarn workspaces](https://yarnpkg.com/features/workspaces) for monorepo management,
-and [the Yarn version plugin](https://yarnpkg.com/features/release-workflow) for versioning/publishing.
+The workspace pins Node.js 18.16.0 in [package.json](./package.json) and [.nvmrc](./.nvmrc). Use [Volta](https://docs.volta.sh/guide/getting-started) or `nvm` to select your Node.js version. [Yarn 3](https://github.com/yarnpkg/berry) manages [workspaces](https://yarnpkg.com/features/workspaces) and the [version plugin](https://yarnpkg.com/features/release-workflow) coordinates version changes.
 
-Using [Volta](https://docs.volta.sh/guide/getting-started) as
-your Node.js version manager is **strongly** recommended, but Node Version Manager `nvm` is also supported.
-Currently, the project is tested with Node.js 18.16.0 or newer.
-
-## Installation
-
-Clone the repo, move to the repo directory, install dependencies, and build the project:
+From a new checkout, install the locked dependencies and build the packages in dependency order. The initial install and build can take several minutes.
 
 ```sh
+git clone https://github.com/PrecisioTech/compose-sdk-monorepo.git
 cd compose-sdk-monorepo
-yarn install
+yarn install --immutable
 yarn build
 ```
 
-(First installation and build may take a few minutes to complete.)
+If the `yarn` command is unavailable, use the [bundled Yarn executable](./docs/hello-world.md) with Node.js.
 
-## Run the Storybook (`@sisense/sdk-ui`)
+## Explore local charts
 
-The Storybook contains chart examples of different chart types and configurations.
-These examples do not need a Sisense instance to run.
-
-From `packages/sdk-ui`, run:
+Run Storybook from the repository root. The script starts the `@sisense/sdk-ui` workspace on port 6006.
 
 ```sh
 yarn storybook
 ```
 
-### Set up another app
+Open [Storybook](http://localhost:6006/) and select **Charts → Categorical → Pie → Pie**. This example uses rows defined in the [story file](./packages/sdk-ui/src/__stories__/pie-chart.stories.tsx) and works without a live Sisense instance.
 
-You can find more information about setting up an app using this SDK in [quickstart.md](./docs-md/sdk/quickstart.md) or [quickstart-angular.md](./docs-md/sdk/quickstart-angular.md).
+For a focused check of the data package, run `yarn workspace @sisense/sdk-data test`. The private [e2e workspace](./e2e/README.md) contains separate Playwright component tests.
+
+## Maintain the guides
+
+The handwritten guides live in `docs/`, which is also the default output directory for TypeDoc. Use `yarn docs:gen --out ./build/api-docs` to keep generated HTML separate. The SDK tutorials and Markdown API reference live in [docs-md/sdk](./docs-md/sdk/).

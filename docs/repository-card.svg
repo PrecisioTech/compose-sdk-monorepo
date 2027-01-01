@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3840" height="2160" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc"><title id="title">compose-sdk-monorepo — Embedded analytics for three frameworks</title><desc id="desc">Product teams can embed Sisense analytics in existing applications and share the same data model across React, Angular and Vue. Two UI adapters lack a test command. The Vue package also imports a dependency absent from its manifest. Render the same local chart in all three frameworks and compare values before release.</desc>
+<rect x="0" y="0" width="1600" height="900" rx="0" fill="#F6F8FA"/>
+<rect x="0" y="0" width="1600" height="265" rx="0" fill="#112942"/>
+<rect x="0" y="0" width="1600" height="7" rx="0" fill="#86E5CC"/>
+<rect x="65" y="51" width="6" height="12" rx="1.7" fill="#86E5CC"/>
+<rect x="74" y="41" width="6" height="22" rx="1.7" fill="#86E5CC"/>
+<rect x="83" y="48" width="6" height="15" rx="1.7" fill="#86E5CC"/>
+<rect x="92" y="34" width="6" height="29" rx="1.7" fill="#86E5CC"/>
+<text x="116" y="59" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#FFFFFF" font-weight="700" text-anchor="start" textLength="100.3" lengthAdjust="spacingAndGlyphs">PRECISIO</text>
+<text x="269" y="59" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#86E5CC" font-weight="700" text-anchor="start" textLength="256.7" lengthAdjust="spacingAndGlyphs">compose-sdk-monorepo</text>
+<text x="1530" y="59" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#86E5CC" font-weight="700" text-anchor="end" textLength="230.5" lengthAdjust="spacingAndGlyphs">REPOSITORY OVERVIEW</text>
+<text x="62" y="137" font-family="Arial, Liberation Sans, sans-serif" font-size="54" fill="#FFFFFF" font-weight="700" text-anchor="start" textLength="1074.3" lengthAdjust="spacingAndGlyphs">Embedded analytics for three frameworks</text>
+<text x="65" y="190" font-family="Arial, Liberation Sans, sans-serif" font-size="27" fill="#E2EDF4" font-weight="400" text-anchor="start" textLength="936.5" lengthAdjust="spacingAndGlyphs">Product teams can embed Sisense analytics in existing applications and share</text>
+<text x="65" y="223" font-family="Arial, Liberation Sans, sans-serif" font-size="27" fill="#E2EDF4" font-weight="400" text-anchor="start" textLength="638.3" lengthAdjust="spacingAndGlyphs">the same data model across React, Angular and Vue.</text>
+<text x="65" y="339" font-family="Arial, Liberation Sans, sans-serif" font-size="47" fill="#086553" font-weight="700" text-anchor="start" textLength="52.3" lengthAdjust="spacingAndGlyphs">12</text>
+<text x="65" y="379" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#4D6374" font-weight="400" text-anchor="start" textLength="121.5" lengthAdjust="spacingAndGlyphs">workspaces</text>
+<text x="565" y="339" font-family="Arial, Liberation Sans, sans-serif" font-size="47" fill="#086553" font-weight="700" text-anchor="start" textLength="26.1" lengthAdjust="spacingAndGlyphs">3</text>
+<text x="565" y="379" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#4D6374" font-weight="400" text-anchor="start" textLength="235.2" lengthAdjust="spacingAndGlyphs">application frameworks</text>
+<rect x="527" y="302" width="2" height="84" rx="0" fill="#CFDEE5"/>
+<text x="1065" y="339" font-family="Arial, Liberation Sans, sans-serif" font-size="47" fill="#086553" font-weight="700" text-anchor="start" textLength="52.3" lengthAdjust="spacingAndGlyphs">10</text>
+<text x="1065" y="379" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#4D6374" font-weight="400" text-anchor="start" textLength="308.1" lengthAdjust="spacingAndGlyphs">packages with test commands</text>
+<rect x="1027" y="302" width="2" height="84" rx="0" fill="#CFDEE5"/>
+<rect x="64" y="424" width="1470" height="222" rx="17" fill="#FFFFFF"/>
+<rect x="95" y="452" width="52" height="40" rx="9" fill="#E3F5EF"/>
+<text x="121" y="481" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#086553" font-weight="700" text-anchor="middle" textLength="25.6" lengthAdjust="spacingAndGlyphs">01</text>
+<text x="169" y="483" font-family="Arial, Liberation Sans, sans-serif" font-size="27" fill="#086553" font-weight="700" text-anchor="start" textLength="217.5" lengthAdjust="spacingAndGlyphs">Define the model</text>
+<text x="95" y="538" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#112942" font-weight="400" text-anchor="start" textLength="354.8" lengthAdjust="spacingAndGlyphs">Use typed dimensions, measures</text>
+<text x="95" y="568" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#112942" font-weight="400" text-anchor="start" textLength="369.5" lengthAdjust="spacingAndGlyphs">and filters to describe the business</text>
+<text x="95" y="598" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#112942" font-weight="400" text-anchor="start" textLength="97.4" lengthAdjust="spacingAndGlyphs">question.</text>
+<path d="M521 532h31m-11 -11l11 11 -11 11" stroke="#086553" stroke-width="3.4" fill="none"/>
+<rect x="592" y="452" width="52" height="40" rx="9" fill="#E3F5EF"/>
+<text x="618" y="481" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#086553" font-weight="700" text-anchor="middle" textLength="25.6" lengthAdjust="spacingAndGlyphs">02</text>
+<text x="666" y="483" font-family="Arial, Liberation Sans, sans-serif" font-size="27" fill="#086553" font-weight="700" text-anchor="start" textLength="181.5" lengthAdjust="spacingAndGlyphs">Run the query</text>
+<text x="592" y="538" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#112942" font-weight="400" text-anchor="start" textLength="371.3" lengthAdjust="spacingAndGlyphs">Build JAQL and send it through the</text>
+<text x="592" y="568" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#112942" font-weight="400" text-anchor="start" textLength="330.4" lengthAdjust="spacingAndGlyphs">shared HTTP client to Sisense.</text>
+<path d="M1018 532h31m-11 -11l11 11 -11 11" stroke="#086553" stroke-width="3.4" fill="none"/>
+<rect x="1089" y="452" width="52" height="40" rx="9" fill="#E3F5EF"/>
+<text x="1115" y="481" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#086553" font-weight="700" text-anchor="middle" textLength="25.6" lengthAdjust="spacingAndGlyphs">03</text>
+<text x="1163" y="483" font-family="Arial, Liberation Sans, sans-serif" font-size="27" fill="#086553" font-weight="700" text-anchor="start" textLength="192.1" lengthAdjust="spacingAndGlyphs">Display results</text>
+<text x="1089" y="538" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#112942" font-weight="400" text-anchor="start" textLength="309.5" lengthAdjust="spacingAndGlyphs">Render a chart, pivot table or</text>
+<text x="1089" y="568" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#112942" font-weight="400" text-anchor="start" textLength="340.2" lengthAdjust="spacingAndGlyphs">dashboard through a framework</text>
+<text x="1089" y="598" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#112942" font-weight="400" text-anchor="start" textLength="86.7" lengthAdjust="spacingAndGlyphs">adapter.</text>
+<rect x="66" y="687" width="5" height="105" rx="0" fill="#9F432F"/>
+<text x="89" y="704" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#9F432F" font-weight="700" text-anchor="start" textLength="105.9" lengthAdjust="spacingAndGlyphs">LIMITATION</text>
+<text x="89" y="745" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#112942" font-weight="400" text-anchor="start" textLength="652.3" lengthAdjust="spacingAndGlyphs">Two UI adapters lack a test command. The Vue package also</text>
+<text x="89" y="775" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#112942" font-weight="400" text-anchor="start" textLength="504.2" lengthAdjust="spacingAndGlyphs">imports a dependency absent from its manifest.</text>
+<rect x="814" y="687" width="5" height="105" rx="0" fill="#086553"/>
+<text x="837" y="704" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#086553" font-weight="700" text-anchor="start" textLength="105.6" lengthAdjust="spacingAndGlyphs">NEXT STEP</text>
+<text x="837" y="745" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#112942" font-weight="400" text-anchor="start" textLength="594.9" lengthAdjust="spacingAndGlyphs">Render the same local chart in all three frameworks and</text>
+<text x="837" y="775" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#112942" font-weight="400" text-anchor="start" textLength="336.2" lengthAdjust="spacingAndGlyphs">compare values before release.</text>
+<rect x="0" y="836" width="1600" height="64" rx="0" fill="#112942"/>
+<text x="65" y="877" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#FFFFFF" font-weight="400" text-anchor="start" textLength="574.9" lengthAdjust="spacingAndGlyphs">TypeScript, Yarn workspaces, React, Preact, Angular and Vue</text>
+<text x="1534" y="877" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#86E5CC" font-weight="700" text-anchor="end" textLength="192.3" lengthAdjust="spacingAndGlyphs">SOURCE   dcca161e</text>
+</svg>
